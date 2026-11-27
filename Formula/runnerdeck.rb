@@ -1,8 +1,8 @@
 class Runnerdeck < Formula
   desc "Dashboard for managing a pool of self-hosted GitHub Actions runners"
   homepage "https://github.com/AnikethTS/RunnerDeck"
-  url "https://github.com/AnikethTS/RunnerDeck/releases/download/v2.2.0/runnerdeck-v2.2.0.zip"
-  sha256 "4c56019ec07a22115d193e0067a5a99d66670fdf148413f2840828d331e80f87"
+  url "https://github.com/AnikethTS/RunnerDeck/releases/download/v2.3.0/runnerdeck-v2.3.0.zip"
+  sha256 "659b283c8f0f406f5ac3c8ba8d3d7e52d597caf497494ded0a94b1f405b462ae"
   license "MIT"
 
   depends_on "gh"
